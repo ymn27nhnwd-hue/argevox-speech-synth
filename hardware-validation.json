@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-08",
+  "device": "MPC One+",
+  "firmware": "3.10.1.12",
+  "reporter": "author",
+  "result": "user-reported pass",
+  "scope": [
+    "audio playback",
+    "physical pads and mapping",
+    "touch keyboard",
+    "per-pad voice controls",
+    "presets",
+    "customized project save/reopen",
+    "MPC sequence playback"
+  ],
+  "final_package": "1.0.0",
+  "final_package_smoke_test": "pending",
+  "cpu_hardware_benchmark": "pending",
+  "aarch64_hardware": "not tested",
+  "sequence_feedback": "Author reports creating a sequence and optimal playback, 2026-12-08."
+}

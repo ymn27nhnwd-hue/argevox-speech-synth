@@ -1,0 +1,1 @@
+Only original Argerax integration and artwork are published here. The reconstructed SAM engine, its tables and compiled plugin binaries are excluded. Engine redistribution remains unresolved. This repository is not an approved Open MPC listing or an installable release.
