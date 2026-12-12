@@ -1,0 +1,11 @@
+{
+  "device": "MPC One+",
+  "firmware": "3.10.1.12",
+  "date": "2026-12-12",
+  "version": "1.0.0",
+  "plugin_sha256": "4365a9fdc9468df6c1fda0cb56c5cc8bc19431f023951896f31dcf0c1796a185",
+  "bench_source_sha256": "e97d2487e0e341b9ac56100c01fc4c33ffd4eb6f549bab375e9d540c87728623",
+  "transport": "Windows OpenSSH temporary transport; supplementary bench based on upstream bench.c with real-time pacing, MIDI 24..39, initial render wait, four voice controls swept at ~10 Hz",
+  "cpu_mask": "2",
+  "exit_code": 0
+}

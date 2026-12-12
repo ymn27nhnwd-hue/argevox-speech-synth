@@ -1,0 +1,11 @@
+plugin /tmp/argevox-speech-synth-arm32.so: instrument, 162 params, open 2020.4 ms; block 128 @ 44100 Hz = 2902 us budget
+stage               mean%     p99%     max%  threads%    peak
+idle                  0.3      0.6      0.8       0.1    0.00
+1 voices              0.4      0.6      0.9       0.1    0.08
+4 voices              0.6      1.0      1.5       0.1    0.24
+8 voices              0.8      1.2      1.9       0.1    0.24
+16 voices             0.6      1.2      2.3       0.1    0.26
+q-link sweep          0.8      1.2      1.9       1.7    0.29
+release tail          0.3      0.8      1.2       0.1    0.24
+worst p99 1.2%, worst block 2.3%, background threads up to 1.7% of a core -> PASS
+{"plugin":"/tmp/argevox-speech-synth-arm32.so","instrument":1,"open_ms":2020.4,"p99_pct":1.2,"max_pct":2.3,"threads_pct":1.7,"verdict":"PASS"}

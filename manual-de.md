@@ -33,3 +33,5 @@ Das MPC-Projekt speichert die sechzehn Texte, Stimmeinstellungen und Pad-Zuordnu
 Der Autor meldet erfolgreiche Wiedergabe-, Touch- und Speicher-/Ladetests mit angepassten Pads auf MPC One+ / OS 3.10.1.12. Das endgültige Paket 1.0.0 muss noch separat installiert und geprüft werden. Ein Hardwaretest für AArch64 und eine CPU-Messung liegen nicht vor.
 
 Integration und eigene Grafik: Argerax. Rekonstruierte SAM-Engine: Sebastian Macke; ursprüngliche Software: Don't Ask Software. Framework: inMusic MPC Plugin Builder SDK. Die Weitergaberechte der SAM-Engine sind ungeklärt; Hinweise zu Drittanbietern und Distribution beachten.
+
+Hardware validation updated 2026-12-12: installation, project recall and sequence playback confirmed on MPC One+ / 3.10.1.12. Standard and paced CPU tests PASS. Pitch/Speed graphical correction confirmed. AArch64 hardware untested. Full scope: hardware-validation.json.

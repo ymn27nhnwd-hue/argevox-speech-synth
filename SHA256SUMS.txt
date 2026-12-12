@@ -1,1 +1,4 @@
-960bfddb08684e23f336867d5a7897a496d5ed625ed43c973c5acf697c940475  Argevox-Speech-Synth-1.0.0-Argerax-source.zip
+0dc93c6253bddd2fe0d4989aec4d570587d3a62c3392df03bd05ead1fa701fcd  Argevox-Speech-Synth-1.0.0-complete-source.zip
+46c99e77a94c06b5781d124316d7344c963e558df30695ed7d799e8269cfdf97  Argevox-Speech-Synth-1.0.0-mpc-aarch64.zip
+c209358d97fba1af3ae9577ff831fe3f57cae94647cff7812981654f244975db  Argevox-Speech-Synth-1.0.0-mpc-armv7.zip
+3a5a3d64a83345dd13f3970b7967d5de1115e3532acddd0576b5dea36d5ab73b  Argevox-Speech-Synth-1.0.0-mpc-sdk.zip

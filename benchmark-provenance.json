@@ -1,0 +1,11 @@
+{
+  "device": "MPC One+",
+  "firmware": "3.10.1.12",
+  "date": "2026-12-12",
+  "version": "1.0.0",
+  "plugin_sha256": "4365a9fdc9468df6c1fda0cb56c5cc8bc19431f023951896f31dcf0c1796a185",
+  "bench_source_sha256": "6a839caaf0482f401c32838123adf1405b248f096d4d210179d7b47df693bca5",
+  "transport": "Windows OpenSSH equivalent of reviewed upstream bench.sh; upstream bench.c unchanged",
+  "cpu_mask": "2",
+  "exit_code": 0
+}

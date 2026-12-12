@@ -1,21 +1,42 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-12",
   "device": "MPC One+",
   "firmware": "3.10.1.12",
-  "reporter": "author",
-  "result": "user-reported pass",
+  "version": "1.0.0",
+  "reporter": "author/user and device measurements",
+  "final_package_smoke_test": "pass: install, restart, saved words/settings and sequence playback confirmed by user",
   "scope": [
-    "audio playback",
-    "physical pads and mapping",
-    "touch keyboard",
-    "per-pad voice controls",
-    "presets",
-    "customized project save/reopen",
-    "MPC sequence playback"
+    "saved words restored",
+    "saved voice settings restored",
+    "sequence playback confirmed by user",
+    "automated keyboard/state/preset/robot tests passed",
+    "two UI tabs and Q-Link maps validated: 0 errors, 0 warnings"
   ],
-  "final_package": "1.0.0",
-  "final_package_smoke_test": "pending",
-  "cpu_hardware_benchmark": "pending",
+  "hardware_cpu_benchmark": {
+    "plugin": "/tmp/argevox-speech-synth-arm32.so",
+    "instrument": 1,
+    "open_ms": 20.4,
+    "p99_pct": 0.8,
+    "max_pct": 1.5,
+    "threads_pct": 0.2,
+    "verdict": "PASS"
+  },
+  "supplementary_paced_benchmark": {
+    "plugin": "/tmp/argevox-speech-synth-arm32.so",
+    "instrument": 1,
+    "open_ms": 2020.4,
+    "p99_pct": 1.2,
+    "max_pct": 2.3,
+    "threads_pct": 1.7,
+    "verdict": "PASS"
+  },
+  "benchmark_notes": [
+    "Percentages are audio callback time relative to 128 frames at 44100 Hz (2902 us), not total MPC CPU usage.",
+    "The instrument supports up to eight simultaneous voices; 16-note stage tests excess triggers, not sixteen simultaneous voices.",
+    "Supplementary paced test permits background synthesis work; threads_pct is background process CPU normalised to one core."
+  ],
+  "device_screenshot": "interface-device.png; real DRM display capture cropped to plugin area; no rendered UI composited",
+  "physical_page_and_qlink_sweep": "User identified inverted Pitch/Speed graphics during final review; visual-only fix installed and confirmed. Full separate SETUP/Q-Link sweep not explicitly re-confirmed.",
   "aarch64_hardware": "not tested",
-  "sequence_feedback": "Author reports creating a sequence and optimal playback, 2026-12-08."
+  "physical_pitch_speed_graphics": "User confirmed corrected display direction on 2026-12-12; sound behaviour unchanged."
 }

@@ -32,6 +32,7 @@ Guardar el proyecto MPC conserva las dieciséis palabras, sus ajustes y el mapa 
 
 ## Verificación y créditos
 
-El autor comunicó pruebas satisfactorias en MPC One+ con OS 3.10.1.12, incluido guardar y reabrir pads personalizados. El paquete final 1.0.0 requiere su comprobación de instalación. El binario AArch64 no tiene una prueba física registrada. No se presenta una medición de CPU en hardware.
 
 S.A.M. reconstruido por Sebastian Macke, basado en el software original de Don't Ask Software. Integración y gráficos originales de Argerax. Framework inMusic MPC Plugin Builder SDK. La redistribución del motor S.A.M. sigue sin aclarar: consultar los avisos de terceros. Gratuito no equivale a una licencia de distribución.
+
+Hardware validation updated 2026-12-12: installation, project recall and sequence playback confirmed on MPC One+ / 3.10.1.12. Standard and paced CPU tests PASS. Pitch/Speed graphical correction confirmed. AArch64 hardware untested. Full scope: hardware-validation.json.

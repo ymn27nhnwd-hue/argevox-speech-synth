@@ -1,0 +1,8 @@
+Own entry: []
+
+Full pinned registry:
+521 entries, 13 collections, 117 listings, 2 problems
+error: catalog/plugins\pimorph.json: summary is 352 characters, the limit is 350: keep the card short and put the detail in the repo README
+error: catalog/added.json: 'pimorph' is not a registry entry
+
+The pimorph problems are unrelated to this one-file addition; no upstream entry was modified.

@@ -1,1 +1,1 @@
-Only original Argerax integration and artwork are published here. The reconstructed SAM engine, its tables and compiled plugin binaries are excluded. Engine redistribution remains unresolved. This repository is not an approved Open MPC listing or an installable release.
+Includes an unlicensed reconstructed S.A.M. engine. Original Argerax contributions are MIT; that does not license the engine. Submitted for case-by-case Open MPC abandonware review, not approved or endorsed. See THIRD-PARTY-NOTICES.md and SAM-PROVENANCE.md.

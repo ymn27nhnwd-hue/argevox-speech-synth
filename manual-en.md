@@ -30,6 +30,7 @@ Classic selects the traditional MPC drum-note layout. Last MIDI Note shows the r
 
 Save the MPC project to keep all sixteen texts, voice settings and pad mapping. A compatible installation restores them when reopened. Changed text and voice settings are synthesized off the audio thread, so allow a short generation delay.
 
-The author reports successful playback, touch editing and customized-project save/reopen tests on MPC One+ / OS 3.10.1.12. The final 1.0.0 package still needs an installation smoke test. AArch64 device behavior and hardware CPU use are not verified.
 
 Original integration and graphics: Argerax. Reconstructed S.A.M. engine: Sebastian Macke; original software: Don't Ask Software. Framework: inMusic MPC Plugin Builder SDK. See the third-party and distribution notices: the engine's redistribution terms remain unresolved.
+
+Hardware validation updated 2026-12-12: installation, project recall and sequence playback confirmed on MPC One+ / 3.10.1.12. Standard and paced CPU tests PASS. Pitch/Speed graphical correction confirmed. AArch64 hardware untested. Full scope: hardware-validation.json.

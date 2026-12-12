@@ -1,7 +1,26 @@
-# Third-party notices â€” source candidate, not a distribution clearance
+# Third-party notices
 
-S.A.M. reconstructed C engine: https://github.com/s-macke/SAM . Original software by Don't Ask Software; the port explicitly does not grant a conventional open-source licence. See the upstream README's License section. No permission to publicly redistribute the engine or its tables is implied by this package.
+Original MPC integration, interface artwork, pad state handling and presets:
+Argerax, copyright 2026. MIT applies to these original contributions only.
 
-Local changes: compile the C sources as C++, declare shared constants and registers correctly, serialize engine calls, reset the output timing index between renders, free the previous render buffer, initialise unwritten samples to silence, bound output writes to 30 seconds, cap user text at 48 characters. Original synthesis tables and voice algorithms retained. Integration code, touchscreen graphics and project state implementation are original Argerax contributions.
+Speech synthesis: Sebastian Macke's C reconstruction of Software Automatic
+Mouth (S.A.M.), originally published by Don't Ask Software in 1982, later
+associated with SoftVoice, Inc. https://github.com/s-macke/SAM
 
-MPC Plugin Builder SDK: https://github.com/inmusic-software/mpc-plugin-builder-sdk . Framework and generated scaffolding remain under the SDK's MIT licence and retain its copyright notices in their source headers.
+The reconstructed engine and its tables have no explicit redistribution
+licence. LicenseRef-SAM-Unlicensed is an identifier for that unresolved status,
+not a licence grant. No public-domain status, copyright expiry or rightsholder
+permission is asserted. See SAM-UPSTREAM-README.md for the upstream notice.
+
+Local engine changes: C++ compatibility/linkage fixes, serialization of calls,
+resetting output timing, releasing the previous buffer, silence initialization,
+30-second bounds checks and a 48-character input limit. Original algorithms
+and synthesis tables are retained. Reconstructed source is included in the
+complete source archive; no commercial ROM image is included.
+
+MPC Plugin Builder SDK: inMusic Brands, Inc., MIT. The included framework and
+SDK tools retain their original notices. See SDK-LICENSE.txt.
+
+This publication requests a case-by-case Open MPC abandonware exception; that
+catalog decision is not rightsholder permission. A rightsholder objection will
+be acted on promptly, including removing distribution and requesting delisting.
