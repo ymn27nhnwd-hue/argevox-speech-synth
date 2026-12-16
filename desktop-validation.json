@@ -1,0 +1,45 @@
+{
+  "version": "0.1.0-alpha.2",
+  "platform": "Windows x86-64",
+  "format": "VST3",
+  "date": "2026-12-16",
+  "pluginval": {
+    "version": "1.0.4",
+    "strictness": 5,
+    "result": "SUCCESS"
+  },
+  "selftest": {
+    "result": "PASS",
+    "failures": 0,
+    "sample_rates": [
+      44100,
+      48000,
+      96000
+    ],
+    "blocks": [
+      37,
+      128,
+      512,
+      1,
+      1000,
+      255,
+      64,
+      1024,
+      16384
+    ],
+    "native_text_enter_escape": true,
+    "state_word_recall": true,
+    "editor_embedding_scaling": true
+  },
+  "ableton_tested": true,
+  "ableton_evidence": {
+    "source": "author confirmation",
+    "date": "2026-12-16",
+    "live_version": "not recorded",
+    "scope": "alpha 2 playback, instant presets, original robot, saved-project words/settings recall after restarting Live; no claim of recorded automation or long-session testing"
+  },
+  "mac_build_available": false,
+  "steinberg_validator_run": false,
+  "snapshot": "Rendered by actual native Windows editor in test host; not an Ableton screenshot",
+  "binary_sha256": "78b616749fca2409b02ffbba7fc62e1904f619efb0f8809a6be69129d02d8574"
+}

@@ -1,0 +1,45 @@
+ARGEVOX SPEECH SYNTH — ARGERAX
+Windows de 64 bits / VST3 / 0.1.0-alpha.2
+
+PRIMERA VERSION DE ESCRITORIO PARA PRUEBAS
+La version de Mac aun no esta incluida. La version de MPC se mantiene aparte.
+
+1. Cerra Ableton Live y extrae el ZIP completo.
+2. Copia la carpeta completa "Argevox Speech Synth.vst3" a:
+   C:\Program Files\Common Files\VST3\
+   No copies solo el archivo de adentro. Conserva Contents\x86_64-win.
+3. En Live, activa la carpeta de sistema de plugins VST3 y volve a escanear.
+4. Busca Argerax / Argevox Speech Synth y cargalo en una pista MIDI.
+5. Toca notas MIDI 24 a 39. En Live suelen llamarse C0 a D#1.
+
+Click en un pad = seleccionar y escuchar.
+Click en el campo grande de palabra = escribir con el teclado de la PC.
+Enter = guardar palabra; Escape = cancelar.
+Limite: 48 caracteres ASCII por pad. El recitador original interpreta ingles.
+Phonetic ON espera fonemas SAM, no texto corriente.
+
+Arrastra una perilla hacia arriba o usa la rueda para aumentar su valor.
+Pitch mas alto = voz mas aguda. Speed mas alto = voz mas rapida.
+Doble click = valor original de esa perilla.
+Menu VOICE = elegir y aplicar inmediatamente un preset al pad seleccionado.
+PREVIEW o barra espaciadora = escuchar la palabra seleccionada.
+Volumen = barra bajo VOLUME. PAD 1 [-]/[+] = cambiar la nota MIDI inicial.
+Tras editar, espera un instante para que se genere la nueva voz.
+
+Cada palabra se reproduce completa: soltar la nota no la corta.
+Hay ocho voces simultaneas. Automatiza los controles P1 a P16 en Live.
+
+PRUEBA IMPORTANTE:
+Escribi palabras propias en varios pads, graba una secuencia, automatiza Pitch
+y Speed, guarda el proyecto, cerra Live y abrilo de nuevo. Confirma que se
+recuperan las palabras, los ajustes y la secuencia. Proba dos instancias.
+Proba tambien abrir/cerrar/redimensionar la ventana mientras reproduce.
+
+Para reportar: indica Windows, version de Live, frecuencia de audio,
+tamano de buffer, que hiciste y que paso. Es una alfa: usa un proyecto de prueba.
+
+Validacion local: pluginval 1.0.4 nivel 5 aprobado; pruebas propias de audio,
+interfaz y estado aprobadas. El autor confirmo alfa 2 en Ableton, incluido cerrar y reabrir el proyecto
+con palabras y ajustes recuperados. Version exacta de Live no registrada.
+
+Creditos y condiciones del motor SAM: ver README.md y carpeta third-party.

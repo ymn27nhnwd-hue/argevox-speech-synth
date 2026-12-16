@@ -1,0 +1,6 @@
+PASS audio 44100 Hz: rms 0.03246 peak 0.0862; variable blocks 1..16384
+PASS audio 48000 Hz: rms 0.03275 peak 0.0854; variable blocks 1..16384
+PASS audio 96000 Hz: rms 0.03089 peak 0.0860; variable blocks 1..16384
+PASS six presets apply immediately through menu commands
+PASS editor embedding, scaling, native text Enter/Escape, project state restore
+RESULT: 0 failures

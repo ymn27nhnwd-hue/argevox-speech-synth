@@ -1,0 +1,96 @@
+# Argevox Speech Synth — desktop alpha
+
+Argerax · Windows x86-64 VST3 · 0.1.0-alpha.2 · 2026-12-16
+
+Sixteen speech pads, native text editing, six voice presets, animated robot,
+host-rate stereo audio and 83 host parameters (master volume, base MIDI note,
+pad layout, and five voice parameters per pad). The horizontal monitor artwork
+and speech engine originate in the released MPC instrument. This is a separate
+desktop product with its own VST3 identity; it does not replace the MPC release.
+
+Windows build passes pluginval 1.0.4 at strictness level 5, including editor,
+editor while processing, audio, automation and state tests. Own DLL-host tests
+confirm audible finite stereo at 44.1/48/96 kHz with block sizes 1..16384,
+native text Enter/Escape, scalable editor and saved word restoration into a
+second instance. **Author confirmed alpha 2 in Ableton on Windows, including immediate voice selection, original robot, and saved-project words/settings recall after closing and reopening Live (2026-12-16). Exact Live version was not recorded.** Other DAWs, multiple instances, extended sessions and automation recording still require user confirmation.
+The official Steinberg validator was not run. Mac VST3/AU is not built yet.
+
+## Install in Ableton Live on Windows
+
+1. Close Live. Extract the ZIP completely.
+2. Copy the complete folder **Argevox Speech Synth.vst3** to
+   `C:\Program Files\Common Files\VST3\`. Windows may ask for administrator
+   permission. Keep its `Contents\x86_64-win\` structure intact.
+3. Open Live, enable **Use VST3 Plug-In System Folders** in the Plug-Ins
+   preferences/settings and rescan. If missing, use Live's full rescan.
+4. Find **Argerax / Argevox Speech Synth**, and put it on a MIDI track.
+5. Play MIDI notes **24–39** (C0–D#1 in Live's usual note naming).
+   The first note is adjustable with the on-screen PAD 1 [-]/[+] controls,
+   or with the Pad 1 Note host parameter. Use Chromatic layout for this range.
+
+Click a pad to select and preview it. Click its large word field, type up to
+48 ASCII characters, and press **Enter** to commit or **Escape** to cancel.
+Clicking elsewhere or closing the editor commits the active text edit.
+Write English text for the original reciter; Phonetic mode instead expects
+SAM phoneme notation. It is not a multilingual modern speech system.
+
+Drag a knob upward or scroll upward to increase its visible value. Increasing
+Pitch raises the voice; increasing Speed speeds it up. Double-click resets that
+parameter. Values are independent per pad. Choosing a voice immediately applies it to the selected pad. The six presets are SAM classic, Argetron,
+Bit Kid, Metal Vox, Orbital and Slow Ghost. Presets are exposed in the editor,
+not as host program slots.
+
+Words are rendered on a background worker. Allow a brief moment after a text
+or voice change before triggering again. Playback is one-shot, with eight
+simultaneous voices; a ninth steals an older voice. MIDI note-off does not cut
+a word short. Stopping processing clears active voices.
+
+Automate P1 Pitch / P1 Speed / P1 Mouth / P1 Throat / P1 Phonetic, and the
+equivalent controls for the other fifteen pads, through Live's Configure panel.
+Speech text is stored in the plugin state, not in an automation parameter.
+Saving a desktop DAW project preserves words and settings; importing MPC
+projects or cross-host preset files is not implemented.
+
+To uninstall: close the DAW and remove only the installed plugin bundle folder.
+
+## Tester checklist / Lista para pruebas
+
+- Windows version, CPU architecture, DAW and exact DAW version.
+- Does the DAW scan and list it? Any scan errors?
+- Do notes 24–39 trigger the sixteen correct words?
+- Can you type, delete, paste, commit with Enter and cancel with Escape?
+- Are all six voice names visible and does selecting each apply it immediately?
+- Do Pitch and Speed increase in the expected direction?
+- Can you record and replay automation for two different pads?
+- Save a project with your own words, quit the DAW, reopen it and check recall.
+- Try two instances with different words and presets.
+- Open/close and resize the editor during playback. Check 44.1 and 48 kHz.
+- Report CPU overloads, missing sound, freezes or crashes with exact steps.
+
+Use a new test project first. Do not replace an essential project with this alpha.
+
+## Build
+
+Python 3 and LLVM MinGW x86-64 UCRT clang++ are required. The validated compiler
+is LLVM MinGW 20260616. All engine, framework and interface source used here is
+included in vendor/ and src/. No JUCE dependency or downloaded runtime is needed
+by the plugin. Build from the source directory:
+
+```powershell
+python build.py --cxx C:/toolchains/llvm-mingw/bin/clang++.exe --out C:/build/speech
+```
+
+Run `speech-desktop-tests.exe` with the path to the inner VST3 binary and a BMP
+snapshot output path. Run Tracktion pluginval on the complete `.vst3` bundle.
+The snapshot is generated by the native editor test host, not taken in Ableton.
+
+## Credits and distribution status
+
+Original Argerax integration, editor and artwork: MIT scoped to that work.
+Open MPC interface declarations: MIT, see third-party/OpenMPC-LICENSE.txt.
+inMusic SDK framework: MIT, see third-party/SDK-LICENSE.txt.
+Original S.A.M.: Don't Ask Software / SoftVoice. Reconstruction: Sebastian
+Macke and contributors. That engine and its tables are **unlicensed**, not MIT
+or public domain. All original notices, source and provenance are included.
+Open MPC accepted the MPC catalog entry on 2026-12-13; that catalog decision
+does not grant rights or approve this separate desktop build. See third-party/.

@@ -1,12 +1,30 @@
-# Argevox Speech Synth 1.0.0
+# Argevox Speech Synth — MPC and Windows
 
 By **Argerax**. Sixteen speech pads built around the reconstructed S.A.M. engine.
 
 **Restricted / unlicensed engine:** S.A.M. has no explicit redistribution
-licence. This is a request for Open MPC's case-by-case abandonware review,
-not an open-source claim for the complete plugin, a rightsholder grant or
-catalog approval. See [provenance and evidence](SAM-PROVENANCE.md), including
+licence. Open MPC accepted the MPC entry on 2026-12-13 under its case-by-case
+abandonware exception ([PR #1564](https://github.com/open-mpc/mpc-vst-plugins/pull/1564)). That catalog decision is not a rightsholder grant, an open-source
+licence for the complete engine, or approval of the separate desktop alpha. See [provenance and evidence](SAM-PROVENANCE.md), including
 the still-accessible SoftVoice website, and [credits](THIRD-PARTY-NOTICES.md).
+
+## Windows VST3 — tester prerelease
+
+**Desktop 0.1.0-alpha.2 for Windows x86-64** is available separately from the stable MPC version.
+[Download Windows alpha 2](https://github.com/ymn27nhnwd-hue/argevox-speech-synth/releases/tag/desktop-v0.1.0-alpha.2).
+[English desktop guide](DESKTOP-README.md) · [Instalacion en espanol](DESKTOP-INSTALAR-ES.txt).
+No Mac build yet. The Windows ZIP includes complete source and licensing notices.
+
+Immediate voice selection, original MPC robot, native typing, scalable horizontal editor and per-pad automation.
+Author confirmed playback and saved-project word/settings recall in Ableton on Windows; exact Live version not recorded.
+pluginval strictness 5 and DLL-host tests pass. Multiple instances, recorded automation and long sessions still need tester reports.
+
+![Native Windows editor rendered by the test host, not an Ableton screenshot](interface-desktop.png)
+
+## Stable MPC 1.0.0
+
+Confirmed by the author on MPC One+ with OS 3.10.1.12 and, after upgrading on 2026-12-16, OS 3.11.0.12.
+The tagged v1.0.0 release and packages remain unchanged.
 
 ## Interface
 
@@ -83,5 +101,5 @@ SoftVoice, Inc. SDK: inMusic Brands, Inc. Notices are retained in the package.
 Independent project; not affiliated with or endorsed by those companies or
 Commodore. No other company's logo or original panel art is used.
 Open MPC enquiry: [#1458](https://github.com/open-mpc/mpc-vst-plugins/issues/1458).
-Listing needs a maintainer decision; a rights-holder objection will be acted
+The MPC catalog entry was accepted on 2026-12-13; a rights-holder objection will be acted
 on promptly, including removing distribution and requesting delisting.

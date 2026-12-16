@@ -1,0 +1,2 @@
+d02202d9e4e6bbddbe8422c0bcd765921bbbecc6adc5ac5fe8556900acdd4f11  Argevox-Speech-Synth-Desktop-0.1.0-alpha.2-Windows-x64.zip
+d1cf3b9d1a166ac518c5aaf2076ecb0d1abd3f66db9bc5b504b81cd1697cf7ce  Argevox-Speech-Synth-Desktop-0.1.0-alpha.2-source.zip
