@@ -71,3 +71,23 @@ jobs:
           name: Argevox-Speech-Synth-Windows-Setup-alpha3
           path: Argevox-Speech-Synth-Desktop-0.1.0-alpha.3-Windows-Setup.exe
           if-no-files-found: error
+  apple-silicon:
+    needs: build
+    runs-on: macos-15
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: Argevox-Speech-Synth-macOS-alpha3
+          path: intel
+      - name: Install the same universal package and test natively on Apple Silicon
+        run: |
+          python3 -m zipfile -e Argevox-Speech-Synth-Desktop-0.1.0-alpha.3-source.zip buildsrc
+          bash buildsrc/argevox-speech-desktop/verify-mac-arm.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Argevox-Speech-Synth-arm64-validation
+          path: arm-logs/
+          if-no-files-found: warn
