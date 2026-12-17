@@ -22,6 +22,7 @@ jobs:
           killall -9 AudioComponentRegistrar 2>/dev/null || true
           set -o pipefail
           auval -v aumu Axsp Agrx 2>&1 | tee auval.txt
+          dist/au-selftest 2>&1 | tee au-selftest.txt
       - name: Save artifacts and diagnostics
         if: always()
         uses: actions/upload-artifact@v4
@@ -33,6 +34,7 @@ jobs:
             dist/*.png
             mac-build.txt
             auval.txt
+            au-selftest.txt
           if-no-files-found: error
   windows-installer:
     runs-on: windows-latest
