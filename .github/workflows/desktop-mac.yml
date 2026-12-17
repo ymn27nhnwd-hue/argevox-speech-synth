@@ -34,3 +34,29 @@ jobs:
             mac-build.txt
             auval.txt
           if-no-files-found: error
+  windows-installer:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract tested Windows bundle and source
+        run: |
+          python -m zipfile -e Argevox-Speech-Synth-Desktop-0.1.0-alpha.3-source.zip buildsrc
+          python -m zipfile -e Argevox-Speech-Synth-Desktop-0.1.0-alpha.3-Windows-candidate.zip win
+      - name: Download official NSIS portable compiler and build installer
+        shell: pwsh
+        run: |
+          python -c "import urllib.request; urllib.request.urlretrieve('https://sourceforge.net/projects/nsis/files/NSIS%203/3.13/nsis-3.13.zip/download','nsis.zip')"
+          Expand-Archive nsis.zip nsis
+          $compiler = (Get-ChildItem nsis -Recurse -Filter makensis.exe | Where-Object { $_.Directory.Name -ne 'Bin' } | Select-Object -First 1).FullName
+          $payload = (Resolve-Path 'win/Argevox Speech Synth.vst3').Path
+          $output = Join-Path $PWD 'Argevox-Speech-Synth-Desktop-0.1.0-alpha.3-Windows-Setup.exe'
+          Push-Location buildsrc/argevox-speech-desktop
+          & $compiler '/V3' ("/DPAYLOAD=" + $payload) ("/DOUTPUT=" + $output) installer-windows.nsi
+          if ($LASTEXITCODE -ne 0) { throw 'NSIS compilation failed' }
+          Pop-Location
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Argevox-Speech-Synth-Windows-Setup-alpha3
+          path: Argevox-Speech-Synth-Desktop-0.1.0-alpha.3-Windows-Setup.exe
+          if-no-files-found: error
