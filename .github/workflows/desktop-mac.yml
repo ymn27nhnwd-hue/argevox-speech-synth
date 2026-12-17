@@ -15,14 +15,20 @@ jobs:
         run: |
           set -o pipefail
           python3 buildsrc/argevox-speech-desktop/build-mac.py --out dist 2>&1 | tee mac-build.txt
-      - name: Validate Audio Unit with Apple auval
+      - name: Verify macOS installation and Audio Unit
+        if: ${{ !cancelled() && hashFiles('dist/*.pkg') != '' }}
         run: |
-          mkdir -p "$HOME/Library/Audio/Plug-Ins/Components"
-          ditto "dist/Argevox Speech Synth.component" "$HOME/Library/Audio/Plug-Ins/Components/Argevox Speech Synth.component"
+          sudo installer -pkg dist/*-macOS-Universal.pkg -target /
+          for component in '/Library/Audio/Plug-Ins/VST3/Argevox Speech Synth.vst3' '/Library/Audio/Plug-Ins/Components/Argevox Speech Synth.component'; do
+            codesign --verify --strict "$component"
+            diff -r "dist/$(basename "$component")" "$component"
+          done
           killall -9 AudioComponentRegistrar 2>/dev/null || true
           set -o pipefail
-          auval -v aumu Axsp Agrx 2>&1 | tee auval.txt
-          dist/au-selftest 2>&1 | tee au-selftest.txt
+          rc=0
+          auval -v aumu Axsp Agrx 2>&1 | tee auval.txt || rc=$?
+          dist/au-selftest 2>&1 | tee au-selftest.txt || rc=$?
+          exit "$rc"
       - name: Save artifacts and diagnostics
         if: always()
         uses: actions/upload-artifact@v4
@@ -57,6 +63,9 @@ jobs:
           & $compiler '/V3' ("/DPAYLOAD=" + $payload) ("/DOUTPUT=" + $output) installer-windows.nsi
           if ($LASTEXITCODE -ne 0) { throw 'NSIS compilation failed' }
           Pop-Location
+      - name: Verify Windows install and uninstall
+        shell: pwsh
+        run: ./buildsrc/argevox-speech-desktop/verify-windows.ps1
       - uses: actions/upload-artifact@v4
         with:
           name: Argevox-Speech-Synth-Windows-Setup-alpha3
