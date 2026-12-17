@@ -1,4 +1,4 @@
-# Argevox Speech Synth � MPC and Windows
+# Argevox Speech Synth — MPC, Windows and macOS
 
 By **Argerax**. Sixteen speech pads built around the reconstructed S.A.M. engine.
 
@@ -8,12 +8,18 @@ abandonware exception ([PR #1564](https://github.com/open-mpc/mpc-vst-plugins/pu
 licence for the complete engine, or approval of the separate desktop alpha. See [provenance and evidence](SAM-PROVENANCE.md), including
 the still-accessible SoftVoice website, and [credits](THIRD-PARTY-NOTICES.md).
 
-## Windows VST3 � tester prerelease
+## Desktop alpha 3 for Windows and macOS
+
+**0.1.0-alpha.3** is a test build. Windows x64 uses VST3. The universal Mac package installs VST3 and Audio Unit for Intel and Apple Silicon.
+
+[Automated tests](https://github.com/ymn27nhnwd-hue/argevox-speech-synth/actions/runs/49971859568) passed on Windows and on both Mac architectures, including Apple’s Audio Unit validation. Testing this alpha in Ableton Live and Logic Pro is still pending. The installers are unsigned and the Mac package is not notarized.
+
+## Windows VST3 — previous tester prerelease
 
 **Desktop 0.1.0-alpha.2 for Windows x86-64** is available separately from the stable MPC version.
 [Download Windows alpha 2](https://github.com/ymn27nhnwd-hue/argevox-speech-synth/releases/tag/desktop-v0.1.0-alpha.2).
-[English desktop guide](DESKTOP-README.md) � [Instalacion en espanol](DESKTOP-INSTALAR-ES.txt).
-No Mac build yet. The Windows ZIP includes complete source and licensing notices.
+[English desktop guide](DESKTOP-README.md) · [Instalacion en espanol](DESKTOP-INSTALAR-ES.txt).
+The Windows ZIP includes complete source and licensing notices.
 
 Immediate voice selection, original MPC robot, native typing, scalable horizontal editor and per-pad automation.
 Author confirmed playback and saved-project word/settings recall in Ableton on Windows; exact Live version not recorded.
@@ -63,7 +69,7 @@ untested on hardware. Back up projects and existing plugin folders first.
 
 ## Manuals
 
-[English](manual-en.md) · [Español](manual-es.md) · [Deutsch](manual-de.md)
+[English](manual-en.md) Â· [EspaÃ±ol](manual-es.md) Â· [Deutsch](manual-de.md)
 
 ## Validation
 
